@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (inet)
 # Auto-generated from blacklist-v4.txt
-# Last updated: 2026-12-01 20:48:33 UTC
+# Last updated: 2026-12-04 04:04:37 UTC
 # Total entries: 1094
 #
 # Usage:
@@ -14,7 +14,7 @@ flush blacklist-v4-tmp
 add blacklist-v4-tmp 2.57.170.0/24
 add blacklist-v4-tmp 5.8.8.0/21
 add blacklist-v4-tmp 5.8.16.0/24
-add blacklist-v4-tmp 5.8.18.0/24
+add blacklist-v4-tmp 5.8.18.0/23
 add blacklist-v4-tmp 5.8.46.0/23
 add blacklist-v4-tmp 5.8.48.0/21
 add blacklist-v4-tmp 5.8.57.0/24
