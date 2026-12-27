@@ -1317,8 +1317,6 @@
 195.54.28.72/30
 # NET-Name: 62.63.100.160/30 ROSOBORONSTANDART-Net ARTX-RIPE-MNT () [FGUP "ROSOBORONSTANDART" Moscow, Russia]
 62.63.100.160/30
-# NET-Name: 92.39.106.20/30 VLG-UVD_Irk20 UNICO-MNT () [Volgograd Police Department]
-92.39.106.20/30
 # NET-Name: 212.57.159.0/24 UFPS ROSTELECOM-MNT () [FGUP "Pochta Rossii" Chelyabinsk, Russia]
 212.57.159.0/24
 # NET-Name: 94.25.57.224/28 UFSB ROSTELECOM-MNT () [JSC Rostelecom Client (city Rostov-na-Donu)]
@@ -1331,8 +1329,6 @@
 89.21.140.104/29
 # NET-Name: 213.243.116.0/24 VOSKHOD-NET MF-MOSCOW-MNT MEGAFON-AUTO-MNT MEGAFON-RIPE-MNT () [FGUP NII Voskhod Moscow, Russia]
 213.243.116.0/24
-# NET-Name: 213.234.13.60/30 UVD-VLG UNICO-MNT () [Lineinoe Upravlenie UVD po transporty Volgograd (Unico Wireless Network)]
-213.234.13.60/30
 # NET-Name: 85.114.30.192/30 FGUP-VNIITVCH-LAN OBIT-MNT () [FGUP VNIITVCH network Obit Telecommunications St.Petersburg]
 85.114.30.192/30
 # NET-Name: 82.151.107.136/29 RU-SECUREMVD-NET ROSTELECOM-MNT () [FGUP "Ohrana" MVD Russia of Belgorodsky reg.]
@@ -1467,24 +1463,10 @@
 85.141.60.96/28
 # NET-Name: 213.85.142.176/28 zavod41-net cnt-mnt () [FGUP "41 Centralnyi zavod zheleznodorozhnoi techniki"]
 213.85.142.176/28
-# NET-Name: 188.247.36.124/30 uvd UNICO-MNT () [krasnoarmeyskiy]
-188.247.36.124/30
-# NET-Name: 188.247.36.128/30 uvd UNICO-MNT () [arakskaya33]
-188.247.36.128/30
-# NET-Name: 188.247.36.132/30 uvd_volgorad_rokossovskogo8 UNICO-MNT () [police]
-188.247.36.132/30
-# NET-Name: 188.247.36.136/30 uvd UNICO-MNT () [degtyareva33]
-188.247.36.136/30
-# NET-Name: 188.247.36.140/30 uvd UNICO-MNT () [degtyareva33]
-188.247.36.140/30
 # NET-Name: 95.167.72.140/30 UVD_EAO ROSTELECOM-MNT () [Ticket 10-04101-2]
 95.167.72.140/30
 # NET-Name: 95.167.72.204/30 FGUP_Okhrana ROSTELECOM-MNT () [Ticket 10-06252-2]
 95.167.72.204/30
-# NET-Name: 188.247.36.204/30 uvd_volgograd_universitetskiy64 UNICO-MNT () [police]
-188.247.36.204/30
-# NET-Name: 213.234.15.228/30 GUVD UNICO-MNT () [krasnoznamenskaya17]
-213.234.15.228/30
 # NET-Name: 212.33.20.48/28 ROSREESTR GLOBUS-MNT () [Federalnaya sluzhba gosudarstvennoj registracyi , kadastra i kartografii]
 212.33.20.48/28
 # NET-Name: 87.249.22.72/29 TEL-NET-9372 TEL-NET-MNT () [object-LENINGRADSKOE7, client-FGUP GPI i NII GA Aeroproekt]
@@ -1687,8 +1669,6 @@
 89.175.176.176/30
 # NET-Name: 185.7.234.188/30 FGUPGUIR-LAN OBIT-MNT () [FGUPGUIR network Obit Telecommunications St.Petersburg]
 185.7.234.188/30
-# NET-Name: 92.39.111.84/30 FGUP-GNIVC-FNS-VLG UNICO-MNT () [FGUP GNIVC FNS, Volgograd (Unico Network)]
-92.39.111.84/30
 # NET-Name: 89.109.250.88/29 CTC_CLIENTS ROSTELECOM-MNT () [FGUP MNIIRIP]
 89.109.250.88/29
 # NET-Name: 62.33.34.16/28 GUVD-NET TRANSTELECOM-MNT () [(RS000417) GUVD po KDR, Krasnodar, Russia]
