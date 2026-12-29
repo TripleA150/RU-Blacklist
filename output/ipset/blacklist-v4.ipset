@@ -1,7 +1,7 @@
 # IPSet blacklist configuration (inet)
 # Auto-generated from blacklist-v4.txt
-# Last updated: 2026-12-27 03:58:50 UTC
-# Total entries: 1064
+# Last updated: 2026-12-29 10:42:34 UTC
+# Total entries: 1063
 #
 # Usage:
 #   ipset restore < blacklist-v4.ipset      # safe to repeat while rules use the set
@@ -659,7 +659,6 @@ add blacklist-v4-tmp 139.45.240.22/32
 add blacklist-v4-tmp 140.99.131.0/24
 add blacklist-v4-tmp 141.11.98.0/24
 add blacklist-v4-tmp 141.136.118.32/28
-add blacklist-v4-tmp 145.63.161.0/24
 add blacklist-v4-tmp 145.63.163.0/24
 add blacklist-v4-tmp 145.63.165.0/24
 add blacklist-v4-tmp 145.63.168.0/24
